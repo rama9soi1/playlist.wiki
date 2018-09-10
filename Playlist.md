@@ -57,7 +57,7 @@ Current Song [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?
 [Spotify](https://open.spotify.com/track/3vOMPZuLshD44DDBWZYOgF?si=-yv0A1fmTq-Q6VhhiusJpg)
 [Chord](http://chordtabs.in.th/song.php?song_id=6421&chord=yes)
 
-12. เล่นของสูง (Klear)
+12. เล่นของสูง (Klear) (Key D)
 [Youtube](https://www.youtube.com/watch?v=askwaQU5r4Q)
 [Spotify](https://open.spotify.com/track/3zzfE7S9hX2yKOcMbxyvhm?si=V2KXpmSSSbiZ9BAYlATIng)
 [Chord](http://chordtabs.in.th/song.php?song_id=1947&chord=yes)
