@@ -47,7 +47,7 @@ All Song [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7
 [Spotify](https://open.spotify.com/track/5OzKApzqDkOVg4P5jQlD8J?si=VATRq34LQiOwm5zbcmOGhw)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Koisuru_Fortune_Cookie_(คุกกี้เสี่ยงทาย)-BNK48-26363.html )
 
-10. Sugar (Maroon5)
+10. Sugar (Maroon5) (Key Db)
 [Youtube](https://www.youtube.com/watch?v=09R8_2nJtjg&feature=youtu.be)
 [Spotify](https://open.spotify.com/track/5d6Mjuu2uCGRPYpFjGpCX5?si=Pd9BzbY0Qnqr7QJCGILv2Q)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Sugar-Maroon_5-11496.html )
