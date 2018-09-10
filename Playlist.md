@@ -1,6 +1,54 @@
 Welcome to the playlist wiki!
 
-1. ภาพจำ (Pop Pongkool)
-[youtube](https://www.youtube.com/watch?v=TgbdwLQDV3s)
+All Song [Sportify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7IA9YZogRH-BRW6U4FOR3Q)
+
+1. ภาพจำ (Pop Pongkool) (Key Ab)
+[Youtube](https://www.youtube.com/watch?v=TgbdwLQDV3s)
 [Spotify](https://open.spotify.com/track/4YRpjJaJpiI36HM36Dn5lS?si=4niLSkTOTLCU_xTyBy9YyQ)
 [Chord](http://chordtabs.in.th/เพลง_ภาพจำ-ป๊อบ_ปองกูล-27823.html )
+
+2. Let it Be (Vazquez Sounds) (Key E)
+[Youtube](https://www.youtube.com/watch?v=LTG-uVV_6q0)
+[Spotify](https://open.spotify.com/track/13tvwyvFEuc7KkLrCIxpFB?si=jyPEl9TqRwqSx9m1lMfYyw)
+[Chord]()
+
+3. You Are The Reason (Calum Scott, Leona Lewis - Duet Version)
+[Youtube](https://www.youtube.com/watch?v=ByfFurjQDb0&feature=youtu.be)
+[Spotify]()
+[Chord](http://chordtabs.in.th/song.php?song_id=26544&chord=yes)
+
+4. เจ็บนิดเดียว (มินตรา น่านเจ้า)
+[Youtube](https://www.youtube.com/watch?v=4EYd63lCpBc&feature=youtu.be)
+[Spotify]()
+[Chord](https://chordify.net/chords/ceb-nid-deiyw-mintra-nan-cea-cover-version-mintra-channel )
+
+5. ฟ้า (Tattoo Color) (Key A)
+[Youtube](https://www.youtube.com/watch?v=FgTNmJKV2eA)
+[Spotify](https://open.spotify.com/track/49P4H6SJkVu2pkuZnuUDk4?si=1IZICEg_S0mWqJYp9uBZQQ)
+[Chord](http://chordtabs.in.th/เพลง_ฟ้า-Tattoo_Colour-50.html )
+
+6. ตาสว่าง (Modern Dog) (Key A)
+[Youtube](https://www.youtube.com/watch?v=pWFB9DOGQqM)
+[Spotify](https://open.spotify.com/track/3vp2Is4RCuNOIWMB159Yoq?si=YoKRuYlFQByfsZ91MY64yQ)
+[Chord](http://chordtabs.in.th/song.php?song_id=717&chord=yes)
+
+7. Still got blue (Gary Moore) (Key E)
+[Youtube](https://www.youtube.com/watch?v=4O_YMLDvvnw)
+[Spotify](https://open.spotify.com/track/0DnGfA1r8pAssJCuq4ojla?si=1nNjMVO1Q3icYKfENUbzDA)
+[Chord](http://chordtabs.in.th/คอร์ดเพลง_Still_Got_The_Blues-Gary_Moore-6563.html)
+
+8. วัดใจ (Silly Fools) (Key Db)
+[Youtube](https://www.youtube.com/watch?v=VNIE3VX1KeA)
+[Spotify](https://open.spotify.com/track/30Mu8HeqKrQp8lQtwujHN3?si=Wy4swB4ETjyxQ_3uvyxVxA)
+[Chord](http://chordtabs.in.th/เพลง_วัดใจ-Silly_Fools-108.html )
+
+9. คุกกี้เสี่ยงทาย (BNK48) (Key -)
+[Youtube](https://www.youtube.com/watch?v=mfqJyKm20Z4)
+[Spotify](https://open.spotify.com/track/5OzKApzqDkOVg4P5jQlD8J?si=VATRq34LQiOwm5zbcmOGhw)
+[Chord](http://chordtabs.in.th/คอร์ดเพลง_Koisuru_Fortune_Cookie_(คุกกี้เสี่ยงทาย)-BNK48-26363.html )
+
+10. Sugar (Maroon5)
+[Youtube](https://www.youtube.com/watch?v=09R8_2nJtjg&feature=youtu.be)
+[Spotify](https://open.spotify.com/track/5d6Mjuu2uCGRPYpFjGpCX5?si=Pd9BzbY0Qnqr7QJCGILv2Q)
+[Chord](http://chordtabs.in.th/คอร์ดเพลง_Sugar-Maroon_5-11496.html )
+
