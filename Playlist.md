@@ -1,6 +1,6 @@
 Welcome to the playlist wiki!
 
-All Song [Sportify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7IA9YZogRH-BRW6U4FOR3Q)
+All Song [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7IA9YZogRH-BRW6U4FOR3Q)
 
 1. ภาพจำ (Pop Pongkool) (Key Ab)
 [Youtube](https://www.youtube.com/watch?v=TgbdwLQDV3s)
