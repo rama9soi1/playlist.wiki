@@ -42,7 +42,7 @@ All Song [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7
 [Spotify](https://open.spotify.com/track/30Mu8HeqKrQp8lQtwujHN3?si=Wy4swB4ETjyxQ_3uvyxVxA)
 [Chord](http://chordtabs.in.th/เพลง_วัดใจ-Silly_Fools-108.html )
 
-9. คุกกี้เสี่ยงทาย (BNK48) (Key -)
+9. คุกกี้เสี่ยงทาย (BNK48) (Key D)
 [Youtube](https://www.youtube.com/watch?v=mfqJyKm20Z4)
 [Spotify](https://open.spotify.com/track/5OzKApzqDkOVg4P5jQlD8J?si=VATRq34LQiOwm5zbcmOGhw)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Koisuru_Fortune_Cookie_(คุกกี้เสี่ยงทาย)-BNK48-26363.html )
