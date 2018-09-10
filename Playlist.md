@@ -1,6 +1,6 @@
 Welcome to the playlist wiki!
 
-Current Song [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7IA9YZogRH-BRW6U4FOR3Q)
+**Current Song** [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7IA9YZogRH-BRW6U4FOR3Q)
 
 1. ภาพจำ (Pop Pongkool) (Key Ab)
 [Youtube](https://www.youtube.com/watch?v=TgbdwLQDV3s)
@@ -62,4 +62,4 @@ Current Song [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?
 [Spotify](https://open.spotify.com/track/3zzfE7S9hX2yKOcMbxyvhm?si=V2KXpmSSSbiZ9BAYlATIng)
 [Chord](http://chordtabs.in.th/song.php?song_id=1947&chord=yes)
 
-New Song
+**New Song**
