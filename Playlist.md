@@ -52,3 +52,12 @@ All Song [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7
 [Spotify](https://open.spotify.com/track/5d6Mjuu2uCGRPYpFjGpCX5?si=Pd9BzbY0Qnqr7QJCGILv2Q)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Sugar-Maroon_5-11496.html )
 
+11. เรือเล็กควรออกจากฝั่ง (Bodyslam)
+[Youtube](https://www.youtube.com/watch?v=6RF1Zz5xcNg)
+[Spotify](https://open.spotify.com/track/3vOMPZuLshD44DDBWZYOgF?si=-yv0A1fmTq-Q6VhhiusJpg)
+[Chord](http://chordtabs.in.th/song.php?song_id=6421&chord=yes)
+
+12. เล่นของสูง (Klear)
+[Youtube](https://www.youtube.com/watch?v=askwaQU5r4Q)
+[Spotify](https://open.spotify.com/track/3zzfE7S9hX2yKOcMbxyvhm?si=V2KXpmSSSbiZ9BAYlATIng)
+[Chord](http://chordtabs.in.th/song.php?song_id=1947&chord=yes)
