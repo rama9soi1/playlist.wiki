@@ -17,7 +17,7 @@ Welcome to the playlist wiki!
 [Spotify]()
 [Chord](http://chordtabs.in.th/song.php?song_id=26544&chord=yes)
 
-4. เจ็บนิดเดียว (มินตรา น่านเจ้า)
+4. เจ็บนิดเดียว (มินตรา น่านเจ้า) (Key Am)
 [Youtube](https://www.youtube.com/watch?v=4EYd63lCpBc&feature=youtu.be)
 [Spotify]()
 [Chord](https://chordify.net/chords/ceb-nid-deiyw-mintra-nan-cea-cover-version-mintra-channel )
