@@ -17,49 +17,50 @@ Welcome to the playlist wiki!
 [Spotify]()
 [Chord](http://chordtabs.in.th/song.php?song_id=26544&chord=yes)
 
-4. เจ็บนิดเดียว (มินตรา น่านเจ้า) (Key Am)
-[Youtube](https://www.youtube.com/watch?v=4EYd63lCpBc&feature=youtu.be)
-[Spotify]()
-[Chord](https://chordify.net/chords/ceb-nid-deiyw-mintra-nan-cea-cover-version-mintra-channel )
-
-5. ฟ้า (Tattoo Color) (Key A)
+4. ฟ้า (Tattoo Color) (Key A)
 [Youtube](https://www.youtube.com/watch?v=FgTNmJKV2eA)
 [Spotify](https://open.spotify.com/track/49P4H6SJkVu2pkuZnuUDk4?si=1IZICEg_S0mWqJYp9uBZQQ)
 [Chord](http://chordtabs.in.th/เพลง_ฟ้า-Tattoo_Colour-50.html )
 
-6. ตาสว่าง (Modern Dog) (Key A)
+5. ตาสว่าง (Modern Dog) (Key A)
 [Youtube](https://www.youtube.com/watch?v=pWFB9DOGQqM)
 [Spotify](https://open.spotify.com/track/3vp2Is4RCuNOIWMB159Yoq?si=YoKRuYlFQByfsZ91MY64yQ)
 [Chord](http://chordtabs.in.th/song.php?song_id=717&chord=yes)
 
-7. Still got blue (Gary Moore) (Key E)
+6. Still got blue (Gary Moore) (Key E)
 [Youtube](https://www.youtube.com/watch?v=4O_YMLDvvnw)
 [Spotify](https://open.spotify.com/track/0DnGfA1r8pAssJCuq4ojla?si=1nNjMVO1Q3icYKfENUbzDA)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Still_Got_The_Blues-Gary_Moore-6563.html)
 
-8. วัดใจ (Silly Fools) (Key Db)
+7. วัดใจ (Silly Fools) (Key Db)
 [Youtube](https://www.youtube.com/watch?v=VNIE3VX1KeA)
 [Spotify](https://open.spotify.com/track/30Mu8HeqKrQp8lQtwujHN3?si=Wy4swB4ETjyxQ_3uvyxVxA)
 [Chord](http://chordtabs.in.th/เพลง_วัดใจ-Silly_Fools-108.html )
 
-9. คุกกี้เสี่ยงทาย (BNK48) (Key D)
+8. คุกกี้เสี่ยงทาย (BNK48) (Key D)
 [Youtube](https://www.youtube.com/watch?v=mfqJyKm20Z4)
 [Spotify](https://open.spotify.com/track/5OzKApzqDkOVg4P5jQlD8J?si=VATRq34LQiOwm5zbcmOGhw)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Koisuru_Fortune_Cookie_(คุกกี้เสี่ยงทาย)-BNK48-26363.html )
 
-10. Sugar (Maroon5) (Key Db)
+9. Sugar (Maroon5) (Key Db)
 [Youtube](https://www.youtube.com/watch?v=09R8_2nJtjg&feature=youtu.be)
 [Spotify](https://open.spotify.com/track/5d6Mjuu2uCGRPYpFjGpCX5?si=Pd9BzbY0Qnqr7QJCGILv2Q)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Sugar-Maroon_5-11496.html )
 
-11. เรือเล็กควรออกจากฝั่ง (Bodyslam) (Key D)
+10. เรือเล็กควรออกจากฝั่ง (Bodyslam) (Key D)
 [Youtube](https://www.youtube.com/watch?v=6RF1Zz5xcNg)
 [Spotify](https://open.spotify.com/track/3vOMPZuLshD44DDBWZYOgF?si=-yv0A1fmTq-Q6VhhiusJpg)
 [Chord](http://chordtabs.in.th/song.php?song_id=6421&chord=yes)
 
-12. เล่นของสูง (Klear) (Key D)
-[Youtube](https://www.youtube.com/watch?v=askwaQU5r4Q)
-[Spotify](https://open.spotify.com/track/3zzfE7S9hX2yKOcMbxyvhm?si=V2KXpmSSSbiZ9BAYlATIng)
-[Chord](http://chordtabs.in.th/song.php?song_id=1947&chord=yes)
-
 **New Song**
+1. อยู่ต่อเลยได้ไหม
+[Youtube](https://www.youtube.com/watch?v=CjyDysVyNdA)
+[Chord](https://chordify.net/chords/-cover-midnight-band-feat-baitoei-zuvapit-madpuppetstudio)
+
+2. คิดมาก (ปาล์มมี่)
+[Youtube](https://www.youtube.com/watch?v=ZRQXFiAc8yQ)
+[Chord](http://chordtabs.in.th/song.php?song_id=3448&chord=yes)
+
+3. ไว้ใจ๋ได้กา (ลานนา คัมมันส์)
+[Youtube](https://www.youtube.com/watch?v=Kl9wZ7qrnfg)
+[Chord](http://chordtabs.in.th/song.php?song_id=13581&chord=yes)
