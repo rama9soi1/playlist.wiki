@@ -64,3 +64,7 @@ Welcome to the playlist wiki!
 3. ไว้ใจ๋ได้กา (ลานนา คัมมันส์)
 [Youtube](https://www.youtube.com/watch?v=Kl9wZ7qrnfg)
 [Chord](http://chordtabs.in.th/song.php?song_id=13581&chord=yes)
+
+4. Wake Me Up When September End (Greenday)
+[Youtube](https://www.youtube.com/watch?v=NU9JoFKlaZ0)
+[Chord](http://chordtabs.in.th/คอร์ดเพลง_Wake_Me_Up_When_September_Ends-Green_Day-20020.html )
