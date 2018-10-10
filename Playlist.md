@@ -55,7 +55,7 @@ Welcome to the playlist wiki!
 **New Song**
 1. อยู่ต่อเลยได้ไหม
 [Youtube](https://www.youtube.com/watch?v=CjyDysVyNdA)
-[Chord](https://chordify.net/chords/-cover-midnight-band-feat-baitoei-zuvapit-madpuppetstudio)
+[Chord](http://chordtabs.in.th/song.php?song_id=4014&chord=yes)
 
 2. คิดมาก (ปาล์มมี่)
 [Youtube](https://www.youtube.com/watch?v=ZRQXFiAc8yQ)
