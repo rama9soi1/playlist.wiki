@@ -40,7 +40,7 @@ Welcome to the playlist wiki!
 8. คุกกี้เสี่ยงทาย (BNK48) (Key D)
 [Youtube](https://www.youtube.com/watch?v=mfqJyKm20Z4)
 [Spotify](https://open.spotify.com/track/5OzKApzqDkOVg4P5jQlD8J?si=VATRq34LQiOwm5zbcmOGhw)
-[Chord](http://chordtabs.in.th/คอร์ดเพลง_Koisuru_Fortune_Cookie_(คุกกี้เสี่ยงทาย)-BNK48-26363.html )
+[Chord](https://www.dontaree.com/คอร์ดเพลง-คุกกี้เสี่ยงทาย-bnk48-คอร์ด-ง่ายๆ/  )
 
 9. Sugar (Maroon5) (Key Db)
 [Youtube](https://www.youtube.com/watch?v=09R8_2nJtjg&feature=youtu.be)
