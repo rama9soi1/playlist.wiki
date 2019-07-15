@@ -52,13 +52,35 @@ Welcome to the playlist wiki!
 [Spotify](https://open.spotify.com/track/3vOMPZuLshD44DDBWZYOgF?si=-yv0A1fmTq-Q6VhhiusJpg)
 [Chord](http://chordtabs.in.th/song.php?song_id=6421&chord=yes)
 
-**New Song**
-1. อยู่ต่อเลยได้ไหม
+11. อยู่ต่อเลยได้ไหม
 [Youtube](https://www.youtube.com/watch?v=CjyDysVyNdA)
 [Chord](http://chordtabs.in.th/song.php?song_id=4014&chord=yes)
 
-2. Wake Me Up When September End (Greenday)
+12. Wake Me Up When September End (Greenday)
 [Youtube](https://www.youtube.com/watch?v=NU9JoFKlaZ0)
 [Chord](http://chordtabs.in.th/คอร์ดเพลง_Wake_Me_Up_When_September_Ends-Green_Day-20020.html )
 
-3. ซ่อนกลิ่น 
+13. ซ่อนกลิ่น (Palmy)
+[Youtube](https://www.youtube.com/watch?v=M7ovvi6UdcI)
+[Chord](http://chordtabs.in.th/song.php?song_id=31453&chord=yes)
+
+14.[MAD] เวลาเธอยิ้ม - Polycat (Cover) | Midnight Band
+[Youtube](https://www.youtube.com/watch?v=82QUAgp9T7A)
+[Chord](https://chordify.net/chords/-polycat-cover-midnight-band-madpuppetstudio)
+
+15. Ink Waruntorn - ความลับมีในโลก
+[Youtube](https://www.youtube.com/watch?v=tfs8AoE_XXc)
+[Chord](http://chordtabs.in.th/song.php?song_id=31968&chord=yes)
+[Chord](https://chordify.net/chords/khwam-lab-mi-ni-lok-secret-ink-waruntorn-official-mv-boxx-music)
+
+
+16. Phum Viphurit - Lover Boy
+[Youtube](https://www.youtube.com/watch?v=8HnLRrQ3RS4)
+[Chord](http://chord.you2play.com/play/4738-lover-boy)
+
+[Chord](https://www.youtube.com/watch?v=6M3SXzHxl6E)
+[Chord](https://tabs.ultimate-guitar.com/tab/phum_viphurit/lover_boy_bass_2380987)
+
+17. The Parkinson - แค่นี้...พอ (Present)
+[Youtube](https://www.youtube.com/watch?v=_-sQSqou2ck)
+[Chord](http://chordtabs.in.th/song.php?song_id=35798&chord=yes)
