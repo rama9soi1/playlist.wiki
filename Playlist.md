@@ -64,22 +64,21 @@ Welcome to the playlist wiki!
 [Youtube](https://www.youtube.com/watch?v=M7ovvi6UdcI)
 [Chord](http://chordtabs.in.th/song.php?song_id=31453&chord=yes)
 
-14.[MAD] เวลาเธอยิ้ม - Polycat (Cover) | Midnight Band
+14. [MAD] เวลาเธอยิ้ม - Polycat (Cover) | Midnight Band
 [Youtube](https://www.youtube.com/watch?v=82QUAgp9T7A)
-[Chord](https://chordify.net/chords/-polycat-cover-midnight-band-madpuppetstudio)
+[Chordify](https://chordify.net/chords/-polycat-cover-midnight-band-madpuppetstudio)
 
 15. Ink Waruntorn - ความลับมีในโลก
 [Youtube](https://www.youtube.com/watch?v=tfs8AoE_XXc)
 [Chord](http://chordtabs.in.th/song.php?song_id=31968&chord=yes)
-[Chord](https://chordify.net/chords/khwam-lab-mi-ni-lok-secret-ink-waruntorn-official-mv-boxx-music)
+[Chordify](https://chordify.net/chords/khwam-lab-mi-ni-lok-secret-ink-waruntorn-official-mv-boxx-music)
 
 
 16. Phum Viphurit - Lover Boy
 [Youtube](https://www.youtube.com/watch?v=8HnLRrQ3RS4)
 [Chord](http://chord.you2play.com/play/4738-lover-boy)
-
-[Chord](https://www.youtube.com/watch?v=6M3SXzHxl6E)
-[Chord](https://tabs.ultimate-guitar.com/tab/phum_viphurit/lover_boy_bass_2380987)
+[Bass Cover](https://www.youtube.com/watch?v=6M3SXzHxl6E)
+[Bass](https://tabs.ultimate-guitar.com/tab/phum_viphurit/lover_boy_bass_2380987)
 
 17. The Parkinson - แค่นี้...พอ (Present)
 [Youtube](https://www.youtube.com/watch?v=_-sQSqou2ck)
