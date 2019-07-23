@@ -83,3 +83,28 @@ Welcome to the playlist wiki!
 17. The Parkinson - แค่นี้...พอ (Present)
 [Youtube](https://www.youtube.com/watch?v=_-sQSqou2ck)
 [Chord](http://chordtabs.in.th/song.php?song_id=35798&chord=yes)
+
+18. YOUNGOHM - ธารารัตน์ (Thararat)
+[Youtube](https://www.youtube.com/watch?v=FemL1-I3s6w)
+[Chord](http://chordtabs.in.th/song.php?song_id=33897&chord=yes)
+
+19. MARINA - ไม่มีเหตุผล | No Reason Feat. นายนะ 
+[Youtube](https://www.youtube.com/watch?v=tXZjywmoOxs)
+[Chord](http://chordtabs.in.th/song.php?song_id=32280&chord=yes)
+
+20. WONDERFRAME - เขาไปแล้ว (Feat. อาม ชุติมา)
+[Youtube](https://www.youtube.com/watch?v=paIrJvhXFXU)
+[Chord](http://chordtabs.in.th/เนื้อเพลง_เขาไปแล้ว-WONDERFRAME-33806.html )
+
+21. NICECNX - หลอก ( PROD. BY BOSSA ON THE BEAT )
+[Youtube](https://www.youtube.com/watch?v=yeLzT0M21Kk)
+[Chord](http://chordtabs.in.th/song.php?song_id=32281&chord=yes)
+
+22. สมองสั่งการช้า - นนท์ ธนนท์ (Drum Cover) | EarthEPD
+[Youtube](https://www.youtube.com/watch?v=9bPHFsc73BU)
+[Chord](http://chordtabs.in.th/song.php?song_id=35434&chord=yes)
+
+23. เมื่อคืน - Season Five feat. The Parkinson
+[Youtube](https://www.youtube.com/watch?v=X_GoyOCzK9Y)
+[Chord](http://chordtabs.in.th/song.php?song_id=34141&chord=yes)
+
