@@ -139,3 +139,7 @@ Welcome to the playlist wiki!
 30. ปล่อย - ป๊อบ ปองกูล [LIVE SESSION]
 [Youtube](https://www.youtube.com/watch?v=Y4-IkpaagI4)
 [Chord](http://chordtabs.in.th/song.php?song_id=8988&chord=yes)
+
+30. ใจชาๆ - Kal
+[Youtube](https://www.youtube.com/watch?v=vUhLiEARlLA&feature=youtu.be)
+[Chord](http://chordtabs.in.th/song.php?song_id=4958&chord=yes)
