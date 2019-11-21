@@ -108,3 +108,34 @@ Welcome to the playlist wiki!
 [Youtube](https://www.youtube.com/watch?v=X_GoyOCzK9Y)
 [Chord](http://chordtabs.in.th/song.php?song_id=34141&chord=yes)
 
+24. ถ้าฉันหายไป - (Skyline) - เอิ๊ต ภัทรวี
+[Youtube](https://www.youtube.com/watch?v=H_DDnW6iwV4)
+[Chord](http://chordtabs.in.th/song.php?song_id=27795&chord=yes)
+
+25. แอบดี - แสตมป์
+[Youtube](https://www.youtube.com/watch?v=uug9odMMI_k)
+[Chord](http://chordtabs.in.th/song.php?song_id=37487&chord=yes)
+	
+26. เธอ + คู่ชีวิต + เรา - หน้ากากราศีธนู | The Mask จักรราศี
+[Youtube](https://youtu.be/Xa78aNN9ZS4)
+[Chord เธอ +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=8608&chord=yes)
+[Chord เรา +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=36047&chord=yes)
+[Chord คู่ชีวิต +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=10429&chord=yes)
+
+27. ฝืน (Big band Version) - LIPTA
+[Youtube](https://www.youtube.com/watch?v=FUX_3KQ7FJc&feature=share)
+[Chord](http://chordtabs.in.th/song.php?song_id=1773&chord=yes)
+
+28. มันคงเป็นความรัก - แสตมป์
+[Youtube](https://music.youtube.com/watch?v=z3FZidigwPA&feature=share)
+[Chord](http://chordtabs.in.th/song.php?song_id=3503&chord=yes)
+[Youtube Live](https://youtu.be/Z160TrS8HmU?t=1820)
+[Chord  +1 เสียง](http://chordtabs.in.th/song.php?song_id=3503&chord=yes)
+
+29. Don't look back in anger - Oasis cover by Image ( อิมเมจ สุธิตา ชนะชัยสุวรรณ )
+[Youtube](https://www.youtube.com/watch?v=0vqlVunOmq0)
+[Chord +1 เสียง](http://chordtabs.in.th/song.php?song_id=2601&chord=yes)
+
+30. ปล่อย - ป๊อบ ปองกูล [LIVE SESSION]
+[Youtube](https://www.youtube.com/watch?v=Y4-IkpaagI4)
+[Chord](http://chordtabs.in.th/song.php?song_id=8988&chord=yes)
