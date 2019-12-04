@@ -73,7 +73,6 @@ Welcome to the playlist wiki!
 [Chord](http://chordtabs.in.th/song.php?song_id=31968&chord=yes)
 [Chordify](https://chordify.net/chords/khwam-lab-mi-ni-lok-secret-ink-waruntorn-official-mv-boxx-music)
 
-
 16. Phum Viphurit - Lover Boy
 [Youtube](https://www.youtube.com/watch?v=8HnLRrQ3RS4)
 [Chord](http://chord.you2play.com/play/4738-lover-boy)
@@ -84,62 +83,38 @@ Welcome to the playlist wiki!
 [Youtube](https://www.youtube.com/watch?v=_-sQSqou2ck)
 [Chord](http://chordtabs.in.th/song.php?song_id=35798&chord=yes)
 
-18. YOUNGOHM - ธารารัตน์ (Thararat)
-[Youtube](https://www.youtube.com/watch?v=FemL1-I3s6w)
-[Chord](http://chordtabs.in.th/song.php?song_id=33897&chord=yes)
-
-19. MARINA - ไม่มีเหตุผล | No Reason Feat. นายนะ 
-[Youtube](https://www.youtube.com/watch?v=tXZjywmoOxs)
-[Chord](http://chordtabs.in.th/song.php?song_id=32280&chord=yes)
-
-20. WONDERFRAME - เขาไปแล้ว (Feat. อาม ชุติมา)
-[Youtube](https://www.youtube.com/watch?v=paIrJvhXFXU)
-[Chord](http://chordtabs.in.th/เนื้อเพลง_เขาไปแล้ว-WONDERFRAME-33806.html )
-
-21. NICECNX - หลอก ( PROD. BY BOSSA ON THE BEAT )
-[Youtube](https://www.youtube.com/watch?v=yeLzT0M21Kk)
-[Chord](http://chordtabs.in.th/song.php?song_id=32281&chord=yes)
-
-22. สมองสั่งการช้า - นนท์ ธนนท์ (Drum Cover) | EarthEPD
-[Youtube](https://www.youtube.com/watch?v=9bPHFsc73BU)
-[Chord](http://chordtabs.in.th/song.php?song_id=35434&chord=yes)
-
-23. เมื่อคืน - Season Five feat. The Parkinson
+18. เมื่อคืน - Season Five feat. The Parkinson
 [Youtube](https://www.youtube.com/watch?v=X_GoyOCzK9Y)
 [Chord](http://chordtabs.in.th/song.php?song_id=34141&chord=yes)
 
-24. ถ้าฉันหายไป - (Skyline) - เอิ๊ต ภัทรวี
+19. ถ้าฉันหายไป - (Skyline) - เอิ๊ต ภัทรวี
 [Youtube](https://www.youtube.com/watch?v=H_DDnW6iwV4)
 [Chord](http://chordtabs.in.th/song.php?song_id=27795&chord=yes)
 
-25. แอบดี - แสตมป์
+20. แอบดี - แสตมป์
 [Youtube](https://www.youtube.com/watch?v=uug9odMMI_k)
 [Chord](http://chordtabs.in.th/song.php?song_id=37487&chord=yes)
 	
-26. เธอ + คู่ชีวิต + เรา - หน้ากากราศีธนู | The Mask จักรราศี
+21. เธอ + คู่ชีวิต + เรา - หน้ากากราศีธนู | The Mask จักรราศี
 [Youtube](https://youtu.be/Xa78aNN9ZS4)
 [Chord เธอ +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=8608&chord=yes)
 [Chord เรา +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=36047&chord=yes)
 [Chord คู่ชีวิต +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=10429&chord=yes)
 
-27. ฝืน (Big band Version) - LIPTA
+22. ฝืน (Big band Version) - LIPTA
 [Youtube](https://www.youtube.com/watch?v=FUX_3KQ7FJc&feature=share)
 [Chord](http://chordtabs.in.th/song.php?song_id=1773&chord=yes)
 
-28. มันคงเป็นความรัก - แสตมป์
+23. มันคงเป็นความรัก - แสตมป์
 [Youtube](https://music.youtube.com/watch?v=z3FZidigwPA&feature=share)
 [Chord](http://chordtabs.in.th/song.php?song_id=3503&chord=yes)
 [Youtube Live](https://youtu.be/Z160TrS8HmU?t=1820)
 [Chord  +1 เสียง](http://chordtabs.in.th/song.php?song_id=3503&chord=yes)
 
-29. Don't look back in anger - Oasis cover by Image ( อิมเมจ สุธิตา ชนะชัยสุวรรณ )
+24. Don't look back in anger - Oasis cover by Image ( อิมเมจ สุธิตา ชนะชัยสุวรรณ )
 [Youtube](https://www.youtube.com/watch?v=0vqlVunOmq0)
 [Chord +1 เสียง](http://chordtabs.in.th/song.php?song_id=2601&chord=yes)
 
-30. ปล่อย - ป๊อบ ปองกูล [LIVE SESSION]
+25. ปล่อย - ป๊อบ ปองกูล [LIVE SESSION]
 [Youtube](https://www.youtube.com/watch?v=Y4-IkpaagI4)
 [Chord](http://chordtabs.in.th/song.php?song_id=8988&chord=yes)
-
-30. ใจชาๆ - Kal
-[Youtube](https://www.youtube.com/watch?v=vUhLiEARlLA&feature=youtu.be)
-[Chord](http://chordtabs.in.th/song.php?song_id=4958&chord=yes)
