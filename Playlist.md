@@ -118,3 +118,7 @@ Welcome to the playlist wiki!
 25. ปล่อย - ป๊อบ ปองกูล [LIVE SESSION]
 [Youtube](https://www.youtube.com/watch?v=Y4-IkpaagI4)
 [Chord](http://chordtabs.in.th/song.php?song_id=8988&chord=yes)
+
+26. Santana - The Game Of Love ft. Michelle Branch (Official Video)
+[Youtube](https://www.youtube.com/watch?v=HKLnmMacEB4)
+[Chord](http://chordtabs.in.th/song.php?song_id=6582&chord=yes)
