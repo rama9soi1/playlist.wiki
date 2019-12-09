@@ -93,16 +93,19 @@ Welcome to the playlist wiki!
 
 20. แอบดี - แสตมป์
 [Youtube](https://www.youtube.com/watch?v=uug9odMMI_k)
+[Chordbook](https://dtinth-chordbook.netlify.com/r9s1-020.html)
 [Chord](http://chordtabs.in.th/song.php?song_id=37487&chord=yes)
 	
 21. เธอ + คู่ชีวิต + เรา - หน้ากากราศีธนู | The Mask จักรราศี
 [Youtube](https://youtu.be/Xa78aNN9ZS4)
+[Chordbook](https://dtinth-chordbook.netlify.com/r9s1-021.html)
 [Chord เธอ +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=8608&chord=yes)
 [Chord เรา +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=36047&chord=yes)
 [Chord คู่ชีวิต +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=10429&chord=yes)
 
 22. ฝืน (Big band Version) - LIPTA
 [Youtube](https://www.youtube.com/watch?v=FUX_3KQ7FJc&feature=share)
+[Chordbook](https://dtinth-chordbook.netlify.com/r9s1-022.html)
 [Chord](http://chordtabs.in.th/song.php?song_id=1773&chord=yes)
 
 23. มันคงเป็นความรัก - แสตมป์
