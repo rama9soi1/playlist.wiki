@@ -122,7 +122,25 @@ Welcome to the playlist wiki!
 [Youtube](https://www.youtube.com/watch?v=Y4-IkpaagI4)
 [Chord](http://chordtabs.in.th/song.php?song_id=8988&chord=yes)
 
-
 26. Santana - The Game Of Love ft. Michelle Branch (Official Video)
 [Youtube](https://www.youtube.com/watch?v=HKLnmMacEB4)
 [Chord](http://chordtabs.in.th/song.php?song_id=6582&chord=yes)
+
+27. [MAD] อยากให้รู้ว่ารักเธอ - Joni Anwar (Cover) | Midnight Band
+[Youtube](https://youtu.be/-Ubd3YvBwlQ)
+[Chord](http://chordtabs.in.th/song.php?song_id=2122&chord=yes) +1 เสียงเต็ม ไม่ต้อง drop คอร์ด ตอนท้ายๆ มีปรับคีย์ ยังฟังไม่ออก
+
+28. MUSE - can't take my eyes off you
+[Youtube](https://www.youtube.com/watch?v=tol9nO0dGjw)
+[Chord](https://www.guitarthai.com/chord/chordview.asp?QID=4316)
+
+29. Jonathan Groff - Lost in the Woods (From "Frozen 2"/Lyric Video)
+[Youtube](https://youtu.be/qiGcfay5jNY)
+[Chordify](https://chordify.net/chords/jonathan-groff-lost-in-the-woods-from-frozen-2-audio-only-disneymusicvevo)
+[Chord](https://tabs.ultimate-guitar.com/tab/misc-cartoons/frozen-2-lost-in-the-woods-chords-2902328)
+
+30. Whats Up- 4 Non Blondes
+[Youtube](https://www.youtube.com/watch?v=6NXnxTNIWkc)
+[Youtube](https://youtu.be/ZCdJq1Xl9EA )
+[Chord](http://chordtabs.in.th/song.php?song_id=2563&chord=yes)
+[Bass](https://www.youtube.com/watch?v=v9HvylZZHps)
