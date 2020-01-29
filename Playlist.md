@@ -90,23 +90,24 @@ Welcome to the playlist wiki!
 19. ถ้าฉันหายไป - (Skyline) - เอิ๊ต ภัทรวี
 [Youtube](https://www.youtube.com/watch?v=H_DDnW6iwV4)
 [Chord](http://chordtabs.in.th/song.php?song_id=27795&chord=yes)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-019.html)
 
 20. แอบดี - แสตมป์
 [Youtube](https://www.youtube.com/watch?v=uug9odMMI_k)
 [Chord](http://chordtabs.in.th/song.php?song_id=37487&chord=yes)
-[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-020.html)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-020.html)
 	
 21. เธอ + คู่ชีวิต + เรา - หน้ากากราศีธนู | The Mask จักรราศี
 [Youtube](https://youtu.be/Xa78aNN9ZS4)
 [Chord เธอ +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=8608&chord=yes)
 [Chord เรา +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=36047&chord=yes)
 [Chord คู่ชีวิต +1 เสียงครึ่ง](http://chordtabs.in.th/song.php?song_id=10429&chord=yes)
-[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-021.html)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-021.html)
 
 22. ฝืน (Big band Version) - LIPTA
 [Youtube](https://www.youtube.com/watch?v=FUX_3KQ7FJc&feature=share)
 [Chord](http://chordtabs.in.th/song.php?song_id=1773&chord=yes)
-[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-022.html)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-022.html)
 
 23. มันคงเป็นความรัก - แสตมป์
 [Youtube](https://music.youtube.com/watch?v=z3FZidigwPA&feature=share)
@@ -130,22 +131,22 @@ Welcome to the playlist wiki!
 27. [MAD] อยากให้รู้ว่ารักเธอ - Joni Anwar (Cover) | Midnight Band
 [Youtube](https://youtu.be/-Ubd3YvBwlQ)
 [Chord](http://chordtabs.in.th/song.php?song_id=2122&chord=yes) +1 เสียงเต็ม ไม่ต้อง drop คอร์ด ตอนท้ายๆ มีปรับคีย์ ยังฟังไม่ออก
-[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-027.html)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-027.html)
 
 28. MUSE - can't take my eyes off you
 [Youtube](https://www.youtube.com/watch?v=tol9nO0dGjw)
 [Chord](https://www.guitarthai.com/chord/chordview.asp?QID=4316)
-[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-028.html)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-028.html)
 
 29. Jonathan Groff - Lost in the Woods (From "Frozen 2"/Lyric Video)
 [Youtube](https://youtu.be/qiGcfay5jNY)
 [Chordify](https://chordify.net/chords/jonathan-groff-lost-in-the-woods-from-frozen-2-audio-only-disneymusicvevo)
 [Chord](https://tabs.ultimate-guitar.com/tab/misc-cartoons/frozen-2-lost-in-the-woods-chords-2902328)
-[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-029.html)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-029.html)
 
 30. Whats Up- 4 Non Blondes
 [Youtube](https://www.youtube.com/watch?v=6NXnxTNIWkc)
 [Youtube](https://youtu.be/ZCdJq1Xl9EA )
 [Chord](http://chordtabs.in.th/song.php?song_id=2563&chord=yes)
 [Bass](https://www.youtube.com/watch?v=v9HvylZZHps)
-[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-030.html)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-030.html)
