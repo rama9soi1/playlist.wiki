@@ -113,6 +113,7 @@ Welcome to the playlist wiki!
 [Chord](http://chordtabs.in.th/song.php?song_id=3503&chord=yes)
 [Youtube Live](https://youtu.be/Z160TrS8HmU?t=1820)
 [Chord  +1 เสียง](http://chordtabs.in.th/song.php?song_id=3503&chord=yes)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-023.html)
 
 24. Don't look back in anger - Oasis cover by Image ( อิมเมจ สุธิตา ชนะชัยสุวรรณ )
 [Youtube](https://www.youtube.com/watch?v=0vqlVunOmq0)
@@ -129,18 +130,22 @@ Welcome to the playlist wiki!
 27. [MAD] อยากให้รู้ว่ารักเธอ - Joni Anwar (Cover) | Midnight Band
 [Youtube](https://youtu.be/-Ubd3YvBwlQ)
 [Chord](http://chordtabs.in.th/song.php?song_id=2122&chord=yes) +1 เสียงเต็ม ไม่ต้อง drop คอร์ด ตอนท้ายๆ มีปรับคีย์ ยังฟังไม่ออก
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-027.html)
 
 28. MUSE - can't take my eyes off you
 [Youtube](https://www.youtube.com/watch?v=tol9nO0dGjw)
 [Chord](https://www.guitarthai.com/chord/chordview.asp?QID=4316)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-028.html)
 
 29. Jonathan Groff - Lost in the Woods (From "Frozen 2"/Lyric Video)
 [Youtube](https://youtu.be/qiGcfay5jNY)
 [Chordify](https://chordify.net/chords/jonathan-groff-lost-in-the-woods-from-frozen-2-audio-only-disneymusicvevo)
 [Chord](https://tabs.ultimate-guitar.com/tab/misc-cartoons/frozen-2-lost-in-the-woods-chords-2902328)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-029.html)
 
 30. Whats Up- 4 Non Blondes
 [Youtube](https://www.youtube.com/watch?v=6NXnxTNIWkc)
 [Youtube](https://youtu.be/ZCdJq1Xl9EA )
 [Chord](http://chordtabs.in.th/song.php?song_id=2563&chord=yes)
 [Bass](https://www.youtube.com/watch?v=v9HvylZZHps)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/r9s1-030.html)
