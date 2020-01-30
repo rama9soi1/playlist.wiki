@@ -141,6 +141,7 @@ Welcome to the playlist wiki!
 29. Jonathan Groff - Lost in the Woods (From "Frozen 2"/Lyric Video)
 [Youtube](https://youtu.be/qiGcfay5jNY)
 [Chordify](https://chordify.net/chords/jonathan-groff-lost-in-the-woods-from-frozen-2-audio-only-disneymusicvevo)
+[Chordify JPEG](https://drive.google.com/file/d/1Xge-6AtJz8XxC0ALPXVJKZyJN_n38JfW/view?usp=sharing)
 [Chord](https://tabs.ultimate-guitar.com/tab/misc-cartoons/frozen-2-lost-in-the-woods-chords-2902328)
 [Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-029.html)
 
