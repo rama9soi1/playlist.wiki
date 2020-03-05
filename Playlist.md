@@ -151,3 +151,11 @@ Welcome to the playlist wiki!
 [Chord](http://chordtabs.in.th/song.php?song_id=2563&chord=yes)
 [Bass](https://www.youtube.com/watch?v=v9HvylZZHps)
 [Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-030.html)
+
+31. Magic hour - t_047 ( feat. Plastic Plastic )
+[Youtube](https://www.youtube.com/watch?v=ryJSQUpDoAw)
+[Chord](https://www.dochord.com/355179/)
+
+32. Plastic Love - Friday Night Plans (Live at Studio Tanta)
+[Youtube](https://www.youtube.com/watch?v=HpN4bdyqHeI)
+[Chord](https://th.bananachords.com/plastic-love-chords-mariya-takeuchi)
