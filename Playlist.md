@@ -155,6 +155,7 @@ Welcome to the playlist wiki!
 31. Magic hour - t_047 ( feat. Plastic Plastic )
 [Youtube](https://www.youtube.com/watch?v=ryJSQUpDoAw)
 [Chord](https://www.dochord.com/355179/)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-031.html)
 
 32. Plastic Love - Friday Night Plans (Live at Studio Tanta)
 [Youtube](https://www.youtube.com/watch?v=HpN4bdyqHeI)
