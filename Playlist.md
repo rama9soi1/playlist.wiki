@@ -161,3 +161,6 @@ Welcome to the playlist wiki!
 [Youtube](https://www.youtube.com/watch?v=HpN4bdyqHeI)
 [Chord](https://th.bananachords.com/plastic-love-chords-mariya-takeuchi)
 [Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-032.html)
+
+33. ORANGE — SILLY FOOLS
+[Youtube](https://www.youtube.com/watch?v=KSPOHP8ObTY)
