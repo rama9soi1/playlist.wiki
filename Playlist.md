@@ -186,3 +186,4 @@ Welcome to the playlist wiki!
 38. ถ้าฉันเป็นเขา - GHOST x Earth Patravee [Jam From Home Challenge]
 [Youtube](https://www.youtube.com/watch?v=Fl7BN0qjYzs)
 [Chord](http://chordtabs.in.th/song.php?song_id=35458&chord=yes)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-038.html)
