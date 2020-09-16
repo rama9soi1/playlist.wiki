@@ -170,6 +170,7 @@ Welcome to the playlist wiki!
 34. ลบไม่ได้ช่วยให้ลืม (Erase) - INK WARUNTORN
 [Youtube](https://www.youtube.com/watch?v=HGkASBMiTkM)
 [Chord](http://chordtabs.in.th/song.php?song_id=41008&chord=yes)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-034.html)
 
 35. พี่ๆ ตัดแว่นให้หน่อย - SERIOUS BACON
 [Youtube](https://www.youtube.com/watch?v=KWhIaytWsms)
