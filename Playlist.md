@@ -165,6 +165,7 @@ Welcome to the playlist wiki!
 33. ORANGE — SILLY FOOLS
 [Youtube](https://www.youtube.com/watch?v=KSPOHP8ObTY)
 [Chord](http://chordtabs.in.th/song.php?song_id=41853&chord=yes)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-033.html)
 
 34. ลบไม่ได้ช่วยให้ลืม (Erase) - INK WARUNTORN
 [Youtube](https://www.youtube.com/watch?v=HGkASBMiTkM)
