@@ -180,3 +180,7 @@ Welcome to the playlist wiki!
 
 37. breathe - 【BOFXV】qfeileadh 
 [Youtube](https://www.youtube.com/watch?v=WufcmZU_3OE)
+
+38. ถ้าฉันเป็นเขา - GHOST x Earth Patravee [Jam From Home Challenge]
+[Youtube](https://www.youtube.com/watch?v=Fl7BN0qjYzs)
+[Chord](http://chordtabs.in.th/song.php?song_id=35458&chord=yes)
