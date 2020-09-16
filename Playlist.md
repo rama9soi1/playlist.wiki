@@ -180,9 +180,11 @@ Welcome to the playlist wiki!
 36. เบื่อ - Silly Fools
 [Youtube](https://www.youtube.com/watch?v=8Da1KGvfpok)
 [Chord](http://chordtabs.in.th/song.php?song_id=4830&chord=yes)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-036.html)
 
 37. breathe - 【BOFXV】qfeileadh 
 [Youtube](https://www.youtube.com/watch?v=WufcmZU_3OE)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-037.html)
 
 38. ถ้าฉันเป็นเขา - GHOST x Earth Patravee [Jam From Home Challenge]
 [Youtube](https://www.youtube.com/watch?v=Fl7BN0qjYzs)
