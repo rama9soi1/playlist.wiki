@@ -175,6 +175,7 @@ Welcome to the playlist wiki!
 35. พี่ๆ ตัดแว่นให้หน่อย - SERIOUS BACON
 [Youtube](https://www.youtube.com/watch?v=KWhIaytWsms)
 [Chord](http://chordtabs.in.th/song.php?song_id=41185&chord=yes)
+[Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-035.html)
 
 36. เบื่อ - Silly Fools
 [Youtube](https://www.youtube.com/watch?v=8Da1KGvfpok)
