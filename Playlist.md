@@ -190,3 +190,16 @@ Welcome to the playlist wiki!
 [Youtube](https://www.youtube.com/watch?v=Fl7BN0qjYzs)
 [Chord](http://chordtabs.in.th/song.php?song_id=35458&chord=yes)
 [Chord@dtinth](https://dtinth-chordbook.netlify.com/chords/r9s1-038.html)
+
+39. Keep Cold - Numcha
+[Youtube](https://www.youtube.com/watch?v=g8z3rLjmFUc)
+[Youtube Live Version](https://www.youtube.com/watch?v=Ojt44xBYBaE)
+[Chord](http://chordtabs.in.th/song.php?song_id=37715&chord=yes)
+
+40. ฮัม (Hum) - Plastic Plastic (ใส่มาเฉยๆ :p )
+[Youtube](https://www.youtube.com/watch?v=j1DLKT1bksU)
+[Chord](http://chordtabs.in.th/song.php?song_id=37733&chord=yes)
+
+41. ดัน...รู้สึก – I HATE MONDAY (ใส่มาเฉยๆ อีกเพลง :p )
+[Youtube](https://www.youtube.com/watch?v=Il2P8a-ZjNY)
+[Chord](http://chordtabs.in.th/song.php?song_id=42653&chord=yes)
