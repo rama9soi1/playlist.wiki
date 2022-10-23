@@ -203,3 +203,30 @@ Welcome to the playlist wiki!
 41. ดัน...รู้สึก – I HATE MONDAY (ใส่มาเฉยๆ อีกเพลง :p )
 [Youtube](https://www.youtube.com/watch?v=Il2P8a-ZjNY)
 [Chord](http://chordtabs.in.th/song.php?song_id=42653&chord=yes)
+
+42. โต๊ะริม - Nont Tanont
+[Youtube Official MV](https://www.youtube.com/watch?v=XqQMisU5En8) 
+[Youtube Cover sarah salola x DoubleBam x JIXGO](https://www.youtube.com/watch?v=p43Z0fd-fkI)
+[Chord](https://www.dochord.com/366947/)
+
+43. ทักครับ - Lipta
+[Youtube](https://www.youtube.com/watch?v=L5SSKx7H-gA)
+[Chord](https://www.dochord.com/366562/)
+
+44. แพ้ความอ่อนแอ - Silly Fool
+[Youtube](https://www.youtube.com/watch?v=8ZuEUIaiJi0)
+[Chord](https://www.dochord.com/364399/)
+
+45. แสแสร้ง - Paper Plan
+[Youtube Official MV](https://www.youtube.com/watch?v=I9TCLKlMzpc)
+[Youtube LIVE SESSION](https://www.youtube.com/watch?v=maL42Ysw0VU) 
+[Chord](https://www.dochord.com/366440/)
+
+46. อย่าอยู่เลย - Tattoo Colour
+[Youtube Official MV](https://www.youtube.com/watch?v=EslLei7vVH8)
+[Youtube LIVE SESSION](https://www.youtube.com/watch?v=HO5OLedjJMk)
+[Chord](https://www.dochord.com/367418/)
+
+47. วาดไว้ – BOWKYLION 
+[Youtube](https://www.youtube.com/watch?v=a0M_QUS3kC0)
+[Chord](https://www.dochord.com/367291/)
