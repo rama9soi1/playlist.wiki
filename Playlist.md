@@ -205,8 +205,8 @@ Welcome to the playlist wiki!
 [Chord](http://chordtabs.in.th/song.php?song_id=42653&chord=yes)
 
 42. โต๊ะริม - Nont Tanont
-[Youtube Official MV](https://www.youtube.com/watch?v=XqQMisU5En8) 
-[Youtube Cover sarah salola x DoubleBam x JIXGO](https://www.youtube.com/watch?v=p43Z0fd-fkI)
+[Youtube (Official)](https://www.youtube.com/watch?v=XqQMisU5En8) 
+[Youtube (Cover Sarah Salola x DoubleBam x JIXGO)](https://www.youtube.com/watch?v=p43Z0fd-fkI)
 [Chord](https://www.dochord.com/366947/)
 
 43. ทักครับ - Lipta
@@ -218,13 +218,13 @@ Welcome to the playlist wiki!
 [Chord](https://www.dochord.com/364399/)
 
 45. แสแสร้ง - Paper Plan
-[Youtube Official MV](https://www.youtube.com/watch?v=I9TCLKlMzpc)
-[Youtube LIVE SESSION](https://www.youtube.com/watch?v=maL42Ysw0VU) 
+[Youtube (Official)](https://www.youtube.com/watch?v=I9TCLKlMzpc)
+[Youtube (LIVE)](https://www.youtube.com/watch?v=maL42Ysw0VU) 
 [Chord](https://www.dochord.com/366440/)
 
 46. อย่าอยู่เลย - Tattoo Colour
-[Youtube Official MV](https://www.youtube.com/watch?v=EslLei7vVH8)
-[Youtube LIVE SESSION](https://www.youtube.com/watch?v=HO5OLedjJMk)
+[Youtube (Official)](https://www.youtube.com/watch?v=EslLei7vVH8)
+[Youtube (LIVE)](https://www.youtube.com/watch?v=HO5OLedjJMk)
 [Chord](https://www.dochord.com/367418/)
 
 47. วาดไว้ – BOWKYLION 
