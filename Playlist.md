@@ -1,6 +1,6 @@
 Welcome to the playlist wiki!
 
-**Current Song** [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7IA9YZogRH-BRW6U4FOR3Q)
+**Current Song** | [Spotify](https://open.spotify.com/playlist/1TXZiNgwRQhIyLPrXVOopE?si=7IA9YZogRH-BRW6U4FOR3Q) | [Youtube Music](https://music.youtube.com/playlist?list=PLSEhfKj16KuHCOYQjKaJvavbif-ElMUB_&feature=share)
 
 1. ภาพจำ (Pop Pongkool) (Key Eb &rarr; E)
 [Youtube](https://www.youtube.com/watch?v=TgbdwLQDV3s)
